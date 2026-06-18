@@ -1,0 +1,1 @@
+import{U as o,ad as p,O as t}from"./index-CkJKsYoh.js";import{a as i}from"./app-shell-BRP-vJXB.js";import"./getPseudoElementBounds-CuLUz8Uq.js";import"./shadowDom-BOJjR9LV.js";import"./info-CApU_Xyc.js";const e=()=>o.jsx(i,{config:p,children:o.jsx(t,{})});export{e as component};
